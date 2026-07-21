@@ -12,10 +12,6 @@ powered by the [OpenWeatherMap API](https://openweathermap.org/api).
 - Friendly, specific error messages (invalid city, bad API key, no
   internet connection, server errors, etc.)
 
-## Screenshot
-
-*(Add a screenshot here once you have one, e.g. `docs/screenshot.png`)*
-
 ## Requirements
 
 - Python 3.9+
